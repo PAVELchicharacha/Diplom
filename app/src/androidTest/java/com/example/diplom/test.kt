@@ -16,7 +16,7 @@ class ExerciseScreenTest {
     fun CeckBD() {
         // 1. Устанавливаем Composable с тестовыми данными
         composeTestRule.setContent {
-            ExerciseScreenTest() // Передаем ViewModel
+            ExerciseScreenTest() 
         }
 
         // 2. Проверяем количество элементов с тегом "ExerciseItem"
