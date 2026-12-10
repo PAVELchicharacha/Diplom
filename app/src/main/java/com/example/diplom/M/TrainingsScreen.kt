@@ -58,7 +58,7 @@ fun ExerciseItem(exercise: Data) {
         modifier = Modifier
             .fillMaxWidth()
             .padding(16.dp)
-            .testTag("ExerciseItem") // ⭐ Вот здесь добавляется тег для тестов
+            .testTag("ExerciseItem") //  Вот здесь добавляется тег для тестов
     ) {
         Text(text = exercise.name, style = MaterialTheme.typography.bodySmall)
         Text(text = exercise.difficulty, style = MaterialTheme.typography.bodyMedium)
